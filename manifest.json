@@ -1,0 +1,20 @@
+{
+    "name" : "PWA Example",
+    "short_name" : "PWAEx",
+    "start_url" : "/index.html",
+    "display" : "standalone",
+    "background_color" : "#e3f2fd",
+    "theme_color" : "#1e88e5",
+    "icons" : [
+        {
+            "src": "/images/icons/icon-baru-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/images/icons/icon-baru-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
